@@ -1,0 +1,2214 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Kredihub Bienestar | Asesoría Psicológica de Emergencia y Terapia Online
+    </title>
+    <meta
+      name="description"
+      content="Asesoría psicológica de emergencia 24/7 y terapia online con psicólogos profesionales. Primera sesión de diagnóstico emocional desde $40.000. Ansiedad, pánico, duelo, burnout, pareja."
+    />
+    <meta
+      name="keywords"
+      content="psicólogo online Colombia, asesoría psicológica emergencia, terapia online, ansiedad, ataque de pánico, depresión, burnout, terapia de pareja, salud mental, psicólogo urgente"
+    />
+    <meta property="og:title" content="Kredihub Bienestar | Psicólogos Online" />
+    <meta
+      property="og:description"
+      content="Habla con un psicólogo profesional hoy mismo. Asesoría de emergencia 24/7 y sesiones de terapia desde $40.000."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <link
+      href="https://assets.calendly.com/assets/external/widget.css"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalBusiness",
+        "name": "Kredihub Bienestar",
+        "description": "Plataforma de asesoría psicológica online y terapia profesional",
+        "medicalSpecialty": "Psychology",
+        "areaServed": "CO",
+        "priceRange": "$$"
+      }
+    </script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+        overflow-x: hidden;
+        background: #f5f1ec;
+      }
+      header {
+        background: linear-gradient(135deg, #2c5f7c 0%, #1f4a63 100%);
+        color: white;
+        padding: 1rem 0;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 10000;
+        box-shadow: 0 2px 20px rgba(44, 95, 124, 0.25);
+      }
+      nav {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 2rem;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+      .logo-mark {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #6ba8c9 0%, #a8c8dc 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+        box-shadow: 0 2px 8px rgba(107, 168, 201, 0.4);
+      }
+      .logo-text {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: white;
+        letter-spacing: 0.3px;
+      }
+      .logo-text small {
+        display: block;
+        font-size: 0.7rem;
+        font-weight: 400;
+        color: #a8c8dc;
+        letter-spacing: 1.5px;
+      }
+      .nav-links {
+        display: flex;
+        gap: 1.8rem;
+        list-style: none;
+      }
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        transition: color 0.3s;
+        font-size: 0.95rem;
+      }
+      .nav-links a:hover {
+        color: #d4a574;
+      }
+      .mobile-menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+      .mobile-menu {
+        display: none;
+        position: fixed;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background: rgba(31, 74, 99, 0.98);
+        padding: 2rem;
+        z-index: 9999;
+      }
+      .mobile-menu.active {
+        display: block;
+      }
+      .mobile-menu a {
+        display: block;
+        color: white;
+        padding: 1rem;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      /* Banda de emergencia 24/7 */
+      .emergency-strip {
+        background: linear-gradient(135deg, #e07856 0%, #cc6644 100%);
+        color: white;
+        padding: 0.7rem 1rem;
+        text-align: center;
+        font-size: 0.9rem;
+        margin-top: 60px;
+        position: relative;
+        z-index: 100;
+      }
+      .emergency-strip a {
+        color: white;
+        font-weight: 600;
+        text-decoration: underline;
+        margin: 0 0.4rem;
+      }
+
+      /* Hero dual */
+      .hero {
+        background: linear-gradient(
+          135deg,
+          #2c5f7c 0%,
+          #6ba8c9 50%,
+          #a8c8dc 100%
+        );
+        color: white;
+        padding: 90px 2rem 100px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        right: -20%;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 255, 0.15) 0%,
+          transparent 70%
+        );
+        border-radius: 50%;
+        pointer-events: none;
+      }
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        font-weight: 700;
+      }
+      .hero p {
+        font-size: 1.25rem;
+        margin-bottom: 2.5rem;
+        opacity: 0.95;
+        max-width: 720px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-cta-dual {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .hero-cta-card {
+        background: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(10px);
+        border: 1.5px solid rgba(255, 255, 255, 0.25);
+        padding: 2rem 1.5rem;
+        border-radius: 18px;
+        text-decoration: none;
+        color: white;
+        transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+        display: block;
+      }
+      .hero-cta-card:hover {
+        transform: translateY(-5px);
+        background: rgba(255, 255, 255, 0.2);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+      }
+      .hero-cta-card.urgent {
+        background: linear-gradient(135deg, #e07856 0%, #cc6644 100%);
+        border-color: rgba(255, 255, 255, 0.4);
+      }
+      .hero-cta-card.urgent:hover {
+        background: linear-gradient(135deg, #d66a4a 0%, #b85838 100%);
+      }
+      .hero-cta-icon {
+        font-size: 2.5rem;
+        margin-bottom: 0.6rem;
+        display: block;
+      }
+      .hero-cta-card h3 {
+        font-size: 1.3rem;
+        margin-bottom: 0.4rem;
+      }
+      .hero-cta-card p {
+        font-size: 0.95rem;
+        opacity: 0.95;
+        margin: 0;
+      }
+
+      .trust-badges {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        margin-top: 2.5rem;
+        flex-wrap: wrap;
+      }
+      .trust-badge {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: rgba(255, 255, 255, 0.15);
+        padding: 0.7rem 1.3rem;
+        border-radius: 30px;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        font-size: 0.9rem;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
+        padding: 0.4rem 1rem;
+        border-radius: 20px;
+        font-weight: 500;
+        margin-bottom: 1rem;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+      }
+
+      /* Botón flotante WhatsApp + SOS */
+      .whatsapp-float,
+      .sos-float {
+        position: fixed;
+        right: 30px;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.6rem;
+        cursor: pointer;
+        z-index: 99999;
+        text-decoration: none;
+        color: white;
+        transition: transform 0.3s;
+      }
+      .whatsapp-float {
+        bottom: 30px;
+        background: #7ba98f;
+        box-shadow: 0 4px 20px rgba(123, 169, 143, 0.5);
+        animation: pulse 2.5s infinite;
+      }
+      .sos-float {
+        bottom: 100px;
+        background: linear-gradient(135deg, #e07856 0%, #cc6644 100%);
+        box-shadow: 0 4px 20px rgba(224, 120, 86, 0.5);
+        font-weight: 700;
+        font-size: 0.85rem;
+        text-align: center;
+        line-height: 1;
+      }
+      .whatsapp-float:hover,
+      .sos-float:hover {
+        transform: scale(1.08);
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+      }
+
+      /* Stats */
+      .stats {
+        background: linear-gradient(135deg, #2c5f7c 0%, #1f4a63 100%);
+        color: white;
+        padding: 3.5rem 2rem;
+      }
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .stat-item h3 {
+        font-size: 2.8rem;
+        margin-bottom: 0.4rem;
+        color: #d4a574;
+        font-weight: 700;
+      }
+      .stat-item p {
+        opacity: 0.9;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+      }
+      .section-title {
+        text-align: center;
+        font-size: 2.3rem;
+        margin-bottom: 1rem;
+        color: #2c5f7c;
+        font-weight: 700;
+      }
+      .section-subtitle {
+        text-align: center;
+        color: #5a7184;
+        margin-bottom: 3rem;
+        font-size: 1.05rem;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      /* Quiz emocional */
+      .quiz-section {
+        background: white;
+      }
+      .quiz-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 1rem;
+        max-width: 1000px;
+        margin: 2rem auto 0;
+      }
+      .quiz-card {
+        background: #f5f1ec;
+        border: 2px solid transparent;
+        border-radius: 14px;
+        padding: 1.5rem 1rem;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-weight: 500;
+        color: #2c5f7c;
+      }
+      .quiz-card:hover {
+        background: #e8f0f6;
+        border-color: #6ba8c9;
+        transform: translateY(-3px);
+      }
+      .quiz-card.selected {
+        background: linear-gradient(135deg, #2c5f7c 0%, #6ba8c9 100%);
+        color: white;
+        border-color: #2c5f7c;
+      }
+      .quiz-icon {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+        display: block;
+      }
+      .quiz-result {
+        max-width: 700px;
+        margin: 2rem auto 0;
+        padding: 2rem;
+        background: linear-gradient(135deg, #f5f1ec 0%, #e8f0f6 100%);
+        border-radius: 14px;
+        border-left: 4px solid #6ba8c9;
+        display: none;
+      }
+      .quiz-result.show {
+        display: block;
+      }
+      .quiz-result h3 {
+        color: #2c5f7c;
+        margin-bottom: 0.8rem;
+      }
+      .quiz-result p {
+        color: #5a7184;
+        margin-bottom: 1.2rem;
+      }
+
+      /* Servicios / paquetes */
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.8rem;
+        margin-top: 3rem;
+      }
+      .service-card {
+        background: white;
+        padding: 2rem;
+        border-radius: 14px;
+        box-shadow: 0 4px 20px rgba(44, 95, 124, 0.08);
+        transition: transform 0.3s, box-shadow 0.3s;
+        border-top: 4px solid #6ba8c9;
+        position: relative;
+      }
+      .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 30px rgba(44, 95, 124, 0.18);
+      }
+      .service-card.featured {
+        border-top-color: #d4a574;
+        background: linear-gradient(180deg, #fff 0%, #fefaf3 100%);
+      }
+      .service-card.featured::before {
+        content: "MÁS POPULAR";
+        position: absolute;
+        top: -12px;
+        right: 20px;
+        background: linear-gradient(135deg, #d4a574 0%, #b8895a 100%);
+        color: white;
+        padding: 0.3rem 0.9rem;
+        border-radius: 20px;
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+      .service-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+      .service-card h3 {
+        color: #2c5f7c;
+        margin-bottom: 0.6rem;
+        font-size: 1.3rem;
+      }
+      .service-price {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #2c5f7c;
+        margin: 0.8rem 0;
+      }
+      .service-price small {
+        font-size: 0.85rem;
+        color: #7a8fa3;
+        font-weight: 400;
+      }
+      .service-card p {
+        color: #5a7184;
+        margin-bottom: 1.2rem;
+        font-size: 0.95rem;
+      }
+      .service-card ul {
+        list-style: none;
+        margin-bottom: 1.5rem;
+      }
+      .service-card ul li {
+        padding: 0.4rem 0;
+        color: #5a7184;
+        font-size: 0.92rem;
+      }
+      .service-card ul li::before {
+        content: "✓ ";
+        color: #7ba98f;
+        font-weight: 700;
+        margin-right: 0.3rem;
+      }
+      .service-cta {
+        display: block;
+        text-align: center;
+        background: linear-gradient(135deg, #2c5f7c 0%, #6ba8c9 100%);
+        color: white;
+        padding: 0.9rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .service-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(44, 95, 124, 0.3);
+      }
+      .service-card.featured .service-cta {
+        background: linear-gradient(135deg, #d4a574 0%, #b8895a 100%);
+      }
+
+      /* Cómo funciona */
+      .process {
+        background: white;
+      }
+      .process-steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .step {
+        text-align: center;
+        padding: 1.5rem;
+      }
+      .step-number {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 64px;
+        height: 64px;
+        background: linear-gradient(135deg, #6ba8c9 0%, #2c5f7c 100%);
+        color: white;
+        border-radius: 50%;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        box-shadow: 0 6px 16px rgba(44, 95, 124, 0.25);
+      }
+      .step h3 {
+        color: #2c5f7c;
+        margin-bottom: 0.6rem;
+      }
+      .step p {
+        color: #5a7184;
+        font-size: 0.95rem;
+      }
+
+      /* Tests gratuitos */
+      .tests-section {
+        background: linear-gradient(135deg, #f5f1ec 0%, #e8f0f6 100%);
+      }
+      .tests-tabs {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        flex-wrap: wrap;
+      }
+      .test-tab {
+        padding: 0.9rem 1.8rem;
+        background: white;
+        border: 2px solid #d6dde4;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-weight: 500;
+        color: #2c5f7c;
+      }
+      .test-tab.active {
+        background: linear-gradient(135deg, #2c5f7c 0%, #6ba8c9 100%);
+        color: white;
+        border-color: #2c5f7c;
+      }
+      .test-content {
+        display: none;
+        max-width: 700px;
+        margin: 0 auto;
+        background: white;
+        padding: 2.5rem;
+        border-radius: 16px;
+        box-shadow: 0 8px 30px rgba(44, 95, 124, 0.1);
+      }
+      .test-content.active {
+        display: block;
+      }
+      .test-content h3 {
+        color: #2c5f7c;
+        margin-bottom: 0.5rem;
+      }
+      .test-content > p {
+        color: #5a7184;
+        margin-bottom: 1.5rem;
+        font-size: 0.95rem;
+      }
+      .test-question {
+        margin-bottom: 1.2rem;
+        padding-bottom: 1.2rem;
+        border-bottom: 1px solid #eef2f6;
+      }
+      .test-question:last-of-type {
+        border-bottom: none;
+      }
+      .test-question label {
+        display: block;
+        margin-bottom: 0.6rem;
+        color: #2c3e50;
+        font-weight: 500;
+        font-size: 0.95rem;
+      }
+      .test-options {
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+      }
+      .test-options label {
+        flex: 1;
+        min-width: 100px;
+        background: #f5f1ec;
+        padding: 0.6rem;
+        border-radius: 8px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-size: 0.85rem;
+        font-weight: 400;
+        color: #5a7184;
+      }
+      .test-options label:hover {
+        background: #e8f0f6;
+      }
+      .test-options input[type="radio"] {
+        display: none;
+      }
+      .test-options input[type="radio"]:checked + span {
+        color: white;
+      }
+      .test-options label:has(input:checked) {
+        background: linear-gradient(135deg, #2c5f7c 0%, #6ba8c9 100%);
+        color: white;
+      }
+      .submit-button {
+        width: 100%;
+        background: linear-gradient(135deg, #2c5f7c 0%, #6ba8c9 100%);
+        color: white;
+        padding: 1rem;
+        border: none;
+        border-radius: 10px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 1rem;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .submit-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(44, 95, 124, 0.3);
+      }
+      .test-result {
+        margin-top: 1.5rem;
+        padding: 1.5rem;
+        border-radius: 12px;
+        display: none;
+      }
+      .test-result.show {
+        display: block;
+      }
+      .test-result.low {
+        background: #e8f5ed;
+        border-left: 4px solid #7ba98f;
+      }
+      .test-result.mid {
+        background: #fef5e7;
+        border-left: 4px solid #d4a574;
+      }
+      .test-result.high {
+        background: #fdeae3;
+        border-left: 4px solid #e07856;
+      }
+      .test-result h4 {
+        margin-bottom: 0.5rem;
+      }
+      .test-result a {
+        display: inline-block;
+        margin-top: 0.8rem;
+        background: #2c5f7c;
+        color: white;
+        padding: 0.6rem 1.2rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+
+      /* Equipo */
+      .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+      }
+      .team-card {
+        background: white;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(44, 95, 124, 0.1);
+        transition: transform 0.3s;
+      }
+      .team-card:hover {
+        transform: translateY(-6px);
+      }
+      .team-photo {
+        height: 220px;
+        background: linear-gradient(135deg, #6ba8c9 0%, #a8c8dc 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 5rem;
+        color: white;
+      }
+      .team-info {
+        padding: 1.5rem;
+      }
+      .team-info h3 {
+        color: #2c5f7c;
+        margin-bottom: 0.3rem;
+      }
+      .team-specialty {
+        color: #d4a574;
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin-bottom: 0.6rem;
+      }
+      .team-info p {
+        color: #5a7184;
+        font-size: 0.9rem;
+        margin-bottom: 0.8rem;
+      }
+      .team-tags {
+        display: flex;
+        gap: 0.4rem;
+        flex-wrap: wrap;
+      }
+      .team-tag {
+        background: #e8f0f6;
+        color: #2c5f7c;
+        padding: 0.25rem 0.7rem;
+        border-radius: 12px;
+        font-size: 0.75rem;
+        font-weight: 500;
+      }
+
+      /* Testimonios */
+      .testimonials {
+        padding: 4rem 2rem;
+        background: #f5f1ec;
+      }
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 3rem auto 0;
+      }
+      .testimonial-card {
+        background: white;
+        padding: 2rem;
+        border-radius: 14px;
+        box-shadow: 0 4px 20px rgba(44, 95, 124, 0.08);
+      }
+      .testimonial-quote {
+        font-size: 3rem;
+        color: #6ba8c9;
+        opacity: 0.4;
+        line-height: 1;
+      }
+      .testimonial-text {
+        margin: 1rem 0;
+        font-style: italic;
+        line-height: 1.8;
+        color: #2c3e50;
+      }
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 1rem;
+      }
+      .testimonial-avatar {
+        width: 48px;
+        height: 48px;
+        background: linear-gradient(135deg, #6ba8c9 0%, #2c5f7c 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 700;
+      }
+      .testimonial-info h4 {
+        color: #2c5f7c;
+        font-size: 1rem;
+      }
+      .testimonial-info p {
+        color: #7a8fa3;
+        font-size: 0.85rem;
+      }
+
+      /* FAQ */
+      .faq {
+        background: white;
+        padding: 4rem 2rem;
+      }
+      .faq-list {
+        max-width: 800px;
+        margin: 3rem auto 0;
+      }
+      .faq-item {
+        background: white;
+        border: 2px solid #eef2f6;
+        border-radius: 12px;
+        margin-bottom: 1rem;
+        overflow: hidden;
+        transition: border-color 0.3s;
+      }
+      .faq-item:hover {
+        border-color: #a8c8dc;
+      }
+      .faq-question {
+        padding: 1.3rem 1.5rem;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 600;
+        color: #2c5f7c;
+      }
+      .faq-icon {
+        font-size: 1.5rem;
+        transition: transform 0.3s;
+        color: #6ba8c9;
+      }
+      .faq-item.active .faq-icon {
+        transform: rotate(45deg);
+      }
+      .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s, padding 0.3s;
+        padding: 0 1.5rem;
+        color: #5a7184;
+      }
+      .faq-item.active .faq-answer {
+        max-height: 500px;
+        padding: 0 1.5rem 1.3rem;
+      }
+
+      /* CTA banner */
+      .cta-banner {
+        background: linear-gradient(135deg, #2c5f7c 0%, #6ba8c9 100%);
+        color: white;
+        padding: 4rem 2rem;
+        text-align: center;
+      }
+      .cta-banner h2 {
+        font-size: 2.3rem;
+        margin-bottom: 1rem;
+      }
+      .cta-banner p {
+        max-width: 700px;
+        margin: 0 auto 2rem;
+        opacity: 0.95;
+      }
+      .cta-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 2rem;
+      }
+      .cta-btn-primary {
+        background: white;
+        color: #2c5f7c;
+        padding: 1rem 2.5rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: all 0.3s;
+      }
+      .cta-btn-primary:hover {
+        background: #d4a574;
+        color: white;
+      }
+      .cta-btn-secondary {
+        background: transparent;
+        color: white;
+        padding: 1rem 2.5rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 700;
+        border: 2px solid white;
+        transition: all 0.3s;
+      }
+      .cta-btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.15);
+      }
+
+      /* Calendly diferenciador */
+      .calendly-section {
+        padding: 4rem 2rem;
+        background: #f5f1ec;
+      }
+      .calendly-tabs {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        margin: 2rem 0;
+        flex-wrap: wrap;
+      }
+      .calendly-tab {
+        padding: 1rem 1.8rem;
+        background: white;
+        border: 2px solid #d6dde4;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-weight: 600;
+        color: #2c5f7c;
+        text-align: center;
+      }
+      .calendly-tab.active {
+        background: linear-gradient(135deg, #2c5f7c 0%, #6ba8c9 100%);
+        color: white;
+        border-color: #2c5f7c;
+      }
+      .calendly-tab small {
+        display: block;
+        font-size: 0.8rem;
+        font-weight: 400;
+        margin-top: 0.2rem;
+        opacity: 0.85;
+      }
+
+      /* Footer */
+      footer {
+        background: linear-gradient(135deg, #1f4a63 0%, #16384b 100%);
+        color: white;
+        padding: 3rem 2rem 1rem;
+      }
+      .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 2rem;
+      }
+      .footer-section h3 {
+        margin-bottom: 1rem;
+        color: #d4a574;
+        font-size: 1.05rem;
+      }
+      .footer-section ul {
+        list-style: none;
+      }
+      .footer-section ul li {
+        margin-bottom: 0.5rem;
+        font-size: 0.92rem;
+      }
+      .footer-section a {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .footer-section a:hover {
+        color: #d4a574;
+      }
+      .emergency-lines {
+        background: rgba(224, 120, 86, 0.15);
+        border: 1px solid rgba(224, 120, 86, 0.4);
+        padding: 1rem;
+        border-radius: 10px;
+        margin-top: 0.8rem;
+      }
+      .emergency-lines strong {
+        color: #ffb89e;
+      }
+      .footer-bottom {
+        text-align: center;
+        margin-top: 2.5rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.85rem;
+      }
+      .footer-bottom a {
+        color: #a8c8dc;
+        text-decoration: none;
+        margin: 0 0.4rem;
+      }
+
+      @media (max-width: 768px) {
+        .nav-links {
+          display: none;
+        }
+        .mobile-menu-btn {
+          display: block;
+        }
+        .hero h1 {
+          font-size: 2rem;
+        }
+        .hero p {
+          font-size: 1rem;
+        }
+        .hero-cta-dual {
+          grid-template-columns: 1fr;
+        }
+        .section-title {
+          font-size: 1.8rem;
+        }
+        .services-grid,
+        .testimonials-grid,
+        .team-grid {
+          grid-template-columns: 1fr;
+        }
+        .cta-buttons {
+          flex-direction: column;
+          align-items: stretch;
+        }
+        .whatsapp-float,
+        .sos-float {
+          right: 18px;
+          width: 55px;
+          height: 55px;
+        }
+        .sos-float {
+          bottom: 90px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <div class="logo-mark">🌊</div>
+          <div class="logo-text">
+            Kredihub Bienestar
+            <small>PSICOLOGÍA Y TERAPIA</small>
+          </div>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#tests">Tests gratuitos</a></li>
+          <li><a href="#equipo">Psicólogos</a></li>
+          <li><a href="#agenda">Agendar</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+      </nav>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#inicio" onclick="toggleMobileMenu()">Inicio</a>
+      <a href="#servicios" onclick="toggleMobileMenu()">Servicios</a>
+      <a href="#tests" onclick="toggleMobileMenu()">Tests gratuitos</a>
+      <a href="#equipo" onclick="toggleMobileMenu()">Psicólogos</a>
+      <a href="#agenda" onclick="toggleMobileMenu()">Agendar</a>
+      <a href="#contacto" onclick="toggleMobileMenu()">Contacto</a>
+    </div>
+
+    <!-- Banda emergencia 24/7 -->
+    <div class="emergency-strip">
+      🚨 ¿Estás en crisis ahora? Línea Nacional <a href="tel:106">106</a> ·
+      Bogotá <a href="tel:106">106</a> · Línea Nacional
+      <a href="tel:192">192 opción 4</a> · disponibles 24/7
+    </div>
+
+    <!-- Hero dual -->
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <div class="badge">🌊 Acompañamiento psicológico profesional</div>
+        <h1>Hablemos. Estamos aquí para ti.</h1>
+        <p>
+          Asesoría psicológica de emergencia y terapia online con psicólogos
+          colegiados. Toma una primera sesión de diagnóstico emocional desde
+          $40.000 y empieza a sentirte mejor hoy.
+        </p>
+
+        <div class="hero-cta-dual">
+          <a href="#emergencia" class="hero-cta-card urgent">
+            <span class="hero-cta-icon">🆘</span>
+            <h3>Estoy en crisis ahora</h3>
+            <p>Asesoría inmediata por chat o videollamada en menos de 30 min</p>
+          </a>
+          <a href="#agenda" class="hero-cta-card">
+            <span class="hero-cta-icon">🗓️</span>
+            <h3>Quiero agendar terapia</h3>
+            <p>Sesión de diagnóstico de 30 min por $40.000 — sin compromiso</p>
+          </a>
+        </div>
+
+        <div class="trust-badges">
+          <div class="trust-badge">
+            <span>🎓</span>
+            <span>Psicólogos colegiados</span>
+          </div>
+          <div class="trust-badge">
+            <span>🔒</span>
+            <span>100% confidencial</span>
+          </div>
+          <div class="trust-badge">
+            <span>💻</span>
+            <span>Online desde tu casa</span>
+          </div>
+          <div class="trust-badge">
+            <span>⚡</span>
+            <span>Atención en menos de 24h</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>+1.500</h3>
+          <p>Sesiones realizadas</p>
+        </div>
+        <div class="stat-item">
+          <h3>96%</h3>
+          <p>Satisfacción</p>
+        </div>
+        <div class="stat-item">
+          <h3>&lt;24h</h3>
+          <p>Tiempo de respuesta</p>
+        </div>
+        <div class="stat-item">
+          <h3>15+</h3>
+          <p>Psicólogos especialistas</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz emocional -->
+    <section class="quiz-section container" id="quiz">
+      <h2 class="section-title">¿Qué te está pasando?</h2>
+      <p class="section-subtitle">
+        Cuéntanos cómo te sientes. Te recomendaremos al psicólogo y enfoque más
+        adecuado para tu situación.
+      </p>
+
+      <div class="quiz-grid">
+        <div class="quiz-card" data-topic="ansiedad" onclick="selectTopic(this)">
+          <span class="quiz-icon">😰</span>Ansiedad o estrés
+        </div>
+        <div class="quiz-card" data-topic="panico" onclick="selectTopic(this)">
+          <span class="quiz-icon">💥</span>Ataques de pánico
+        </div>
+        <div
+          class="quiz-card"
+          data-topic="depresion"
+          onclick="selectTopic(this)"
+        >
+          <span class="quiz-icon">🌧️</span>Tristeza o depresión
+        </div>
+        <div class="quiz-card" data-topic="duelo" onclick="selectTopic(this)">
+          <span class="quiz-icon">🕊️</span>Duelo o pérdida
+        </div>
+        <div class="quiz-card" data-topic="pareja" onclick="selectTopic(this)">
+          <span class="quiz-icon">💔</span>Problemas de pareja
+        </div>
+        <div class="quiz-card" data-topic="burnout" onclick="selectTopic(this)">
+          <span class="quiz-icon">🔥</span>Burnout laboral
+        </div>
+        <div class="quiz-card" data-topic="sueno" onclick="selectTopic(this)">
+          <span class="quiz-icon">🌙</span>Insomnio
+        </div>
+        <div
+          class="quiz-card"
+          data-topic="autoestima"
+          onclick="selectTopic(this)"
+        >
+          <span class="quiz-icon">🪞</span>Autoestima
+        </div>
+        <div class="quiz-card" data-topic="trauma" onclick="selectTopic(this)">
+          <span class="quiz-icon">🌀</span>Trauma o TEPT
+        </div>
+        <div class="quiz-card" data-topic="tdah" onclick="selectTopic(this)">
+          <span class="quiz-icon">⚡</span>TDAH adulto
+        </div>
+        <div class="quiz-card" data-topic="ai" onclick="selectTopic(this)">
+          <span class="quiz-icon">🤖</span>Ansiedad por IA / trabajo
+        </div>
+        <div class="quiz-card" data-topic="otro" onclick="selectTopic(this)">
+          <span class="quiz-icon">💭</span>Otra cosa
+        </div>
+      </div>
+
+      <div class="quiz-result" id="quizResult">
+        <h3 id="quizResultTitle">Tu recomendación</h3>
+        <p id="quizResultText"></p>
+        <a href="#agenda" class="service-cta" id="quizResultCta">
+          Agendar sesión recomendada
+        </a>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="process container">
+      <h2 class="section-title">Así funciona</h2>
+      <p class="section-subtitle">
+        Empezar terapia es más fácil de lo que crees. En 3 pasos estás hablando
+        con tu psicólogo.
+      </p>
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Cuéntanos qué sientes</h3>
+          <p>
+            Responde el quiz emocional o agenda directamente. Sin formularios
+            largos, sin juicios.
+          </p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Te asignamos psicólogo</h3>
+          <p>
+            En menos de 24h te conectamos con el especialista ideal según tu
+            situación, presupuesto y horario.
+          </p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Primera sesión</h3>
+          <p>
+            Sesión de diagnóstico de 30 min por $40.000. Sin compromiso de
+            continuar. Tú decides el siguiente paso.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios / paquetes -->
+    <section class="container" id="servicios">
+      <h2 class="section-title">Nuestros servicios</h2>
+      <p class="section-subtitle">
+        Modalidades pensadas para cada momento. Empieza con el diagnóstico de 30
+        min y luego decide cómo continuar.
+      </p>
+
+      <div class="services-grid">
+        <div class="service-card" id="emergencia">
+          <div class="service-icon">🆘</div>
+          <h3>Asesoría de emergencia</h3>
+          <div class="service-price">
+            $80.000 <small>/ 45 min · respuesta &lt; 30 min</small>
+          </div>
+          <p>
+            Para crisis emocionales agudas: ataques de pánico, episodios de
+            ansiedad fuerte, ideación de daño, crisis de pareja.
+          </p>
+          <ul>
+            <li>Atención por chat o videollamada</li>
+            <li>Disponibilidad ampliada (8am – 10pm)</li>
+            <li>Plan de contención inmediato</li>
+            <li>Seguimiento al día siguiente</li>
+          </ul>
+          <a href="#agenda" class="service-cta">Solicitar atención urgente</a>
+        </div>
+
+        <div class="service-card featured">
+          <div class="service-icon">🌊</div>
+          <h3>Sesión de diagnóstico</h3>
+          <div class="service-price">
+            $40.000 <small>/ 30 min · primera vez</small>
+          </div>
+          <p>
+            La primera conversación. Conocer al psicólogo, entender qué te pasa
+            y trazar un plan. Sin compromiso de continuar.
+          </p>
+          <ul>
+            <li>Evaluación inicial profesional</li>
+            <li>Recomendación de enfoque y duración</li>
+            <li>Sin compromiso de paquete</li>
+            <li>100% online por videollamada</li>
+          </ul>
+          <a href="#agenda" class="service-cta">Agendar mi primera sesión</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💬</div>
+          <h3>Sesión de terapia</h3>
+          <div class="service-price">$120.000 <small>/ 60 min</small></div>
+          <p>
+            Sesión completa de psicoterapia con tu psicólogo asignado. Para
+            quienes ya hicieron diagnóstico o vienen de otro proceso.
+          </p>
+          <ul>
+            <li>60 minutos de sesión profunda</li>
+            <li>Enfoque adaptado (TCC, ACT, EMDR, sistémico)</li>
+            <li>Tareas y seguimiento entre sesiones</li>
+            <li>Reagenda gratuita con 24h de aviso</li>
+          </ul>
+          <a href="#agenda" class="service-cta">Agendar sesión de 60 min</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📦</div>
+          <h3>Paquete 4 sesiones</h3>
+          <div class="service-price">
+            $440.000 <small>/ ahorra $40.000</small>
+          </div>
+          <p>
+            Cuatro sesiones de 60 min con el mismo psicólogo. Ideal para
+            procesos de mediano plazo y mantener continuidad.
+          </p>
+          <ul>
+            <li>4 sesiones de 60 min</li>
+            <li>Mismo psicólogo todo el proceso</li>
+            <li>Chat de soporte entre sesiones</li>
+            <li>Vigencia de 3 meses</li>
+          </ul>
+          <a href="#agenda" class="service-cta">Comprar paquete</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💑</div>
+          <h3>Terapia de pareja</h3>
+          <div class="service-price">$160.000 <small>/ 75 min</small></div>
+          <p>
+            Para parejas que quieren reconectar, resolver conflictos
+            recurrentes, definir reglas o cerrar el ciclo de forma sana.
+          </p>
+          <ul>
+            <li>Sesión conjunta de 75 min</li>
+            <li>Terapeutas especialistas en pareja</li>
+            <li>Enfoque sistémico y Gottman</li>
+            <li>Conexión con asesoría legal si separan</li>
+          </ul>
+          <a href="#agenda" class="service-cta">Agendar terapia de pareja</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🏢</div>
+          <h3>Programas para empresas</h3>
+          <div class="service-price">
+            Personalizado <small>/ desde 5 colaboradores</small>
+          </div>
+          <p>
+            Programa de Asistencia al Empleado (EAP). Cuida la salud mental de
+            tu equipo y reduce ausentismo y rotación.
+          </p>
+          <ul>
+            <li>Sesiones individuales para colaboradores</li>
+            <li>Talleres de prevención de burnout</li>
+            <li>Reportes anónimos para RR.HH.</li>
+            <li>Línea de crisis 24/7</li>
+          </ul>
+          <a href="#contacto" class="service-cta">Solicitar propuesta</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tests gratuitos -->
+    <section class="tests-section">
+      <div class="container" id="tests">
+        <h2 class="section-title">Tests gratuitos validados</h2>
+        <p class="section-subtitle">
+          Cuestionarios clínicos validados internacionalmente para conocer tu
+          nivel de ansiedad o depresión. No reemplazan un diagnóstico
+          profesional.
+        </p>
+
+        <div class="tests-tabs">
+          <div class="test-tab active" onclick="switchTest('gad7')">
+            😰 Ansiedad (GAD-7)
+          </div>
+          <div class="test-tab" onclick="switchTest('phq9')">
+            🌧️ Depresión (PHQ-9)
+          </div>
+        </div>
+
+        <!-- Test GAD-7 -->
+        <div id="gad7" class="test-content active">
+          <h3>Test de ansiedad GAD-7</h3>
+          <p>
+            En las últimas 2 semanas, ¿con qué frecuencia te has sentido afectado
+            por los siguientes problemas?
+          </p>
+
+          <form id="gad7Form" onsubmit="event.preventDefault(); calcGad7();">
+            <div id="gad7Questions"></div>
+            <button type="submit" class="submit-button">Ver mi resultado</button>
+          </form>
+          <div id="gad7Result" class="test-result"></div>
+        </div>
+
+        <!-- Test PHQ-9 -->
+        <div id="phq9" class="test-content">
+          <h3>Test de depresión PHQ-9</h3>
+          <p>
+            En las últimas 2 semanas, ¿con qué frecuencia te has sentido afectado
+            por los siguientes problemas?
+          </p>
+
+          <form id="phq9Form" onsubmit="event.preventDefault(); calcPhq9();">
+            <div id="phq9Questions"></div>
+            <button type="submit" class="submit-button">Ver mi resultado</button>
+          </form>
+          <div id="phq9Result" class="test-result"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipo de psicólogos -->
+    <section class="container" id="equipo">
+      <h2 class="section-title">Nuestro equipo de psicólogos</h2>
+      <p class="section-subtitle">
+        Profesionales colegiados con tarjeta profesional vigente y formación en
+        diversos enfoques terapéuticos.
+      </p>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-photo">👩‍⚕️</div>
+          <div class="team-info">
+            <h3>Dra. [Nombre Pendiente]</h3>
+            <div class="team-specialty">Ansiedad y trastornos del ánimo</div>
+            <p>
+              Psicóloga clínica con 8 años de experiencia. Especialista en
+              terapia cognitivo-conductual y mindfulness.
+            </p>
+            <div class="team-tags">
+              <span class="team-tag">TCC</span>
+              <span class="team-tag">Mindfulness</span>
+              <span class="team-tag">Adultos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">👨‍⚕️</div>
+          <div class="team-info">
+            <h3>Dr. [Nombre Pendiente]</h3>
+            <div class="team-specialty">Trauma y duelo</div>
+            <p>
+              Psicólogo certificado en EMDR. 10 años acompañando procesos de
+              duelo, TEPT y eventos traumáticos.
+            </p>
+            <div class="team-tags">
+              <span class="team-tag">EMDR</span>
+              <span class="team-tag">TEPT</span>
+              <span class="team-tag">Duelo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">👩‍⚕️</div>
+          <div class="team-info">
+            <h3>Dra. [Nombre Pendiente]</h3>
+            <div class="team-specialty">Pareja y familia</div>
+            <p>
+              Terapeuta sistémica formada en método Gottman. Experta en crisis
+              de pareja, infidelidad y separaciones sanas.
+            </p>
+            <div class="team-tags">
+              <span class="team-tag">Sistémica</span>
+              <span class="team-tag">Pareja</span>
+              <span class="team-tag">Familia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">👨‍⚕️</div>
+          <div class="team-info">
+            <h3>Dr. [Nombre Pendiente]</h3>
+            <div class="team-specialty">Burnout y vida laboral</div>
+            <p>
+              Psicólogo organizacional. Especialista en burnout, ansiedad por IA,
+              fatiga digital y reorientación profesional.
+            </p>
+            <div class="team-tags">
+              <span class="team-tag">ACT</span>
+              <span class="team-tag">Burnout</span>
+              <span class="team-tag">Coaching</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials" id="testimonios">
+      <div class="container">
+        <h2 class="section-title">Lo que dicen quienes ya empezaron</h2>
+        <p class="section-subtitle">
+          Testimonios anónimos de personas que dieron el primer paso.
+        </p>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">
+              Llegué con ataques de pánico nocturnos. La sesión de diagnóstico
+              me dio claridad y en 4 sesiones aprendí a manejarlos. Pude volver
+              a dormir.
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">M</div>
+              <div class="testimonial-info">
+                <h4>Mariana, 28 años</h4>
+                <p>Bogotá · Ansiedad</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">
+              Llevaba meses sin querer levantarme. La primera sesión de 30 min
+              me convenció: por fin alguien que no me juzgó. Hoy llevo 3 meses
+              en terapia y respiro distinto.
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">J</div>
+              <div class="testimonial-info">
+                <h4>Juan, 35 años</h4>
+                <p>Medellín · Depresión</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">
+              Mi pareja y yo estábamos a punto de separarnos. La terapia nos
+              dio herramientas para hablar sin pelear. No salvamos la relación,
+              pero sí cerramos el ciclo en paz.
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">A</div>
+              <div class="testimonial-info">
+                <h4>Andrés y Camila</h4>
+                <p>Cali · Terapia de pareja</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA banner -->
+    <section class="cta-banner">
+      <h2>¿Listo para sentirte mejor?</h2>
+      <p>
+        El primer paso es el más difícil. Agenda tu sesión de diagnóstico de 30
+        min por $40.000 y conversemos hoy.
+      </p>
+      <div class="cta-buttons">
+        <a href="#agenda" class="cta-btn-primary">📅 Agendar mi sesión</a>
+        <a href="#whatsapp-pending" class="cta-btn-secondary"
+          >💬 Hablar por WhatsApp</a
+        >
+      </div>
+    </section>
+
+    <!-- Calendly -->
+    <section class="calendly-section" id="agenda">
+      <div class="container">
+        <h2 class="section-title">Agenda tu sesión</h2>
+        <p class="section-subtitle">
+          Elige el tipo de sesión y selecciona el día y hora que mejor te
+          convenga.
+        </p>
+
+        <div class="calendly-tabs">
+          <div
+            class="calendly-tab active"
+            onclick="switchCalendly('diagnostico')"
+          >
+            🌊 Sesión de diagnóstico
+            <small>30 min · $40.000</small>
+          </div>
+          <div class="calendly-tab" onclick="switchCalendly('terapia')">
+            💬 Sesión de terapia
+            <small>60 min · $120.000</small>
+          </div>
+          <div class="calendly-tab" onclick="switchCalendly('pareja')">
+            💑 Terapia de pareja
+            <small>75 min · $160.000</small>
+          </div>
+        </div>
+
+        <div
+          id="calendly-container"
+          style="
+            min-width: 320px;
+            height: 700px;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+          "
+        ></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section-title">Preguntas frecuentes</h2>
+
+        <div class="faq-list">
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>¿Las sesiones son confidenciales?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Sí. Todos nuestros psicólogos están sujetos al secreto
+                profesional según la Ley 1090 de 2006 que regula el ejercicio de
+                la psicología en Colombia. Tus datos personales y de salud están
+                protegidos por la Ley 1581 de 2012 (habeas data).
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>¿Las sesiones online son tan efectivas como las presenciales?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Sí. Múltiples estudios muestran que la terapia online tiene
+                resultados equivalentes a la presencial para la mayoría de
+                condiciones (ansiedad, depresión leve a moderada, estrés,
+                burnout). Trabajamos bajo la Resolución 2654 de 2019 que regula
+                la telesalud en Colombia.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>¿Cuánto cuesta?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Sesión de diagnóstico (primera vez): <strong>$40.000 / 30
+                min</strong>. Sesión de terapia: <strong>$120.000 / 60
+                min</strong>. Terapia de pareja: <strong>$160.000 / 75
+                min</strong>. Asesoría de emergencia: <strong>$80.000 / 45
+                min</strong>. Paquete de 4 sesiones: $440.000.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>¿Qué pasa si estoy en una crisis ahora mismo?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Si hay riesgo vital o ideación suicida, llama de inmediato a la
+                <strong>Línea 106</strong> (Bogotá), <strong>Línea 192 opción
+                4</strong> (nacional) o al <strong>123</strong>. También puedes
+                solicitar nuestra asesoría de emergencia que responde en menos
+                de 30 minutos en horario ampliado.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>¿Cómo elijo al psicólogo correcto?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Responde el quiz emocional de esta página y te recomendaremos al
+                profesional con la especialidad y enfoque adecuados. Si en la
+                primera sesión no hay buena conexión, te asignamos otro
+                psicólogo sin costo adicional.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>¿Aceptan EPS o medicina prepagada?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Por ahora trabajamos con pago directo. Emitimos factura
+                electrónica que puedes presentar a tu medicina prepagada para
+                solicitar reembolso si tu plan lo cubre.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>¿Puedo reagendar o cancelar?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Sí, sin costo si avisas con al menos 24 horas de anticipación.
+                Cancelaciones con menos de 24h tienen un cargo del 50%.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+              <span>¿Qué necesito para una sesión online?</span>
+              <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Conexión a internet estable, un dispositivo con cámara y micrófono
+                (celular, tablet o computador) y un espacio privado donde
+                puedas hablar con tranquilidad. Te enviamos el link 30 minutos
+                antes de la sesión.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Kredihub Bienestar</h3>
+          <p style="color: rgba(255, 255, 255, 0.85); font-size: 0.92rem">
+            Acompañamiento psicológico profesional. Parte del grupo Kredihub
+            junto a
+            <a href="https://servicios.kredihub.co" target="_blank"
+              >servicios.kredihub.co</a
+            >.
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Servicios</h3>
+          <ul>
+            <li><a href="#emergencia">Asesoría de emergencia</a></li>
+            <li><a href="#agenda">Sesión de diagnóstico</a></li>
+            <li><a href="#agenda">Terapia individual</a></li>
+            <li><a href="#agenda">Terapia de pareja</a></li>
+            <li><a href="#servicios">Programas para empresas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <ul>
+            <li>📱 WhatsApp: <em>(pendiente)</em></li>
+            <li>📧 bienestar@kredihub.co</li>
+            <li>📍 Bogotá, Colombia · 100% online</li>
+          </ul>
+
+          <div class="emergency-lines">
+            <strong>🚨 Líneas de crisis 24/7</strong>
+            <ul style="margin-top: 0.5rem">
+              <li><a href="tel:106">Línea 106 (Bogotá)</a></li>
+              <li><a href="tel:192">Línea 192 opción 4 (nacional)</a></li>
+              <li><a href="tel:123">123 (emergencias)</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Información</h3>
+          <ul>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><a href="#equipo">Equipo de psicólogos</a></li>
+            <li><a href="#tests">Tests gratuitos</a></li>
+            <li><a href="#politica">Política de privacidad</a></li>
+            <li><a href="#habeas-data">Habeas data</a></li>
+          </ul>
+          <p
+            style="
+              color: rgba(255, 255, 255, 0.6);
+              font-size: 0.8rem;
+              margin-top: 1rem;
+            "
+          >
+            Cumplimos Ley 1090/2006, Ley 1581/2012 y Resolución 2654/2019.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Kredihub Bienestar. Todos los derechos reservados.
+          <br />
+          Esta plataforma no sustituye atención psiquiátrica de urgencia. En
+          caso de riesgo vital llama al 123 o a la Línea 106.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Botones flotantes -->
+    <a
+      href="#emergencia"
+      class="sos-float"
+      title="Necesito ayuda urgente"
+      aria-label="Solicitar atención de emergencia"
+    >
+      SOS
+    </a>
+    <a
+      href="#whatsapp-pending"
+      class="whatsapp-float"
+      onclick="alert('WhatsApp en configuración. Por ahora agenda tu sesión en el calendario.'); return false;"
+      title="WhatsApp (próximamente)"
+      aria-label="WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" style="width: 30px; height: 30px; fill: white">
+        <path
+          d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-5.253 1.408 1.409-5.235-0.322-0.532c-1.343-2.22-2.053-4.775-2.053-7.413 0-7.72 6.28-14 14-14s14 6.28 14 14-6.28 14-14 14zM21.803 18.697c-0.288-0.144-1.707-0.842-1.972-0.938-0.265-0.095-0.458-0.144-0.651 0.144s-0.747 0.938-0.916 1.13c-0.169 0.192-0.337 0.216-0.625 0.072s-1.218-0.449-2.321-1.433c-0.858-0.766-1.437-1.713-1.606-2.001s-0.018-0.443 0.126-0.587c0.13-0.13 0.288-0.337 0.432-0.506s0.192-0.289 0.288-0.481c0.096-0.192 0.048-0.361-0.024-0.506s-0.651-1.569-0.892-2.149c-0.235-0.564-0.474-0.487-0.651-0.496-0.169-0.008-0.361-0.010-0.554-0.010s-0.506 0.072-0.771 0.361c-0.265 0.289-1.011 0.989-1.011 2.411s1.035 2.797 1.179 2.989c0.144 0.192 2.033 3.104 4.926 4.353 0.688 0.296 1.225 0.473 1.643 0.605 0.691 0.22 1.32 0.189 1.816 0.115 0.554-0.083 1.707-0.697 1.947-1.371s0.24-1.251 0.168-1.371c-0.072-0.12-0.265-0.192-0.554-0.337z"
+        ></path>
+      </svg>
+    </a>
+
+    <script src="https://assets.calendly.com/assets/external/widget.js"></script>
+    <script>
+      // ============================
+      // Calendly URLs (mismo account jgomezes1079, eventos diferenciados)
+      // Reemplaza los slugs con los event types reales que crees en Calendly
+      // ============================
+      const CALENDLY_URLS = {
+        diagnostico:
+          "https://calendly.com/jgomezes1079/sesion-diagnostico-30min",
+        terapia: "https://calendly.com/jgomezes1079/sesion-terapia-60min",
+        pareja: "https://calendly.com/jgomezes1079/terapia-pareja-75min",
+      };
+
+      // ============================
+      // Mobile menu
+      // ============================
+      function toggleMobileMenu() {
+        document.getElementById("mobileMenu").classList.toggle("active");
+      }
+
+      // ============================
+      // Quiz emocional
+      // ============================
+      const QUIZ_RECS = {
+        ansiedad: {
+          title: "Te recomendamos: Sesión de diagnóstico TCC",
+          text:
+            "La ansiedad responde muy bien a terapia cognitivo-conductual y mindfulness. Empieza con la sesión de diagnóstico de 30 min para definir tu plan.",
+        },
+        panico: {
+          title: "Atención prioritaria: Asesoría de emergencia",
+          text:
+            "Los ataques de pánico requieren atención pronta. Te sugerimos la asesoría de emergencia (45 min, respuesta < 30 min) o la sesión de diagnóstico si no es agudo.",
+        },
+        depresion: {
+          title: "Te recomendamos: Sesión de diagnóstico",
+          text:
+            "Te asignaremos un psicólogo especialista en trastornos del ánimo. Si los síntomas son intensos, considera además consulta psiquiátrica paralela.",
+        },
+        duelo: {
+          title: "Te recomendamos: Terapia con enfoque EMDR o humanista",
+          text:
+            "Procesar una pérdida lleva tiempo. Te conectamos con un psicólogo especialista en duelo. Empieza con la sesión de diagnóstico.",
+        },
+        pareja: {
+          title: "Te recomendamos: Terapia de pareja",
+          text:
+            "Sesión conjunta de 75 min con terapeuta sistémico. Si tu pareja no quiere venir, también podemos trabajarlo en terapia individual.",
+        },
+        burnout: {
+          title: "Te recomendamos: Terapia con enfoque ACT",
+          text:
+            "El burnout combina agotamiento, cinismo y baja eficacia. Trabajamos con terapia de aceptación y compromiso para recuperar tu energía.",
+        },
+        sueno: {
+          title: "Te recomendamos: Sesión de diagnóstico",
+          text:
+            "El insomnio suele ser síntoma de ansiedad o depresión. Hacemos una evaluación inicial y trabajamos con TCC para el insomnio (TCC-I).",
+        },
+        autoestima: {
+          title: "Te recomendamos: Terapia individual prolongada",
+          text:
+            "Trabajar autoestima requiere proceso sostenido. El paquete de 4 sesiones es buen punto de partida después del diagnóstico.",
+        },
+        trauma: {
+          title: "Te recomendamos: Terapia EMDR",
+          text:
+            "EMDR es uno de los tratamientos más efectivos para TEPT y traumas. Te asignamos un psicólogo certificado.",
+        },
+        tdah: {
+          title: "Te recomendamos: Evaluación + terapia conductual",
+          text:
+            "El TDAH adulto requiere evaluación clínica y, en muchos casos, evaluación psiquiátrica. Empezamos con sesión de diagnóstico.",
+        },
+        ai: {
+          title: "Te recomendamos: Terapia ACT + coaching laboral",
+          text:
+            "La ansiedad por IA y el burnout digital son cada vez más comunes. Combinamos terapia ACT con coaching de reorientación profesional.",
+        },
+        otro: {
+          title: "Te recomendamos: Sesión de diagnóstico",
+          text:
+            "Cuéntanos en la primera sesión qué te pasa. El psicólogo te recomendará el mejor enfoque y duración.",
+        },
+      };
+
+      function selectTopic(card) {
+        document
+          .querySelectorAll(".quiz-card")
+          .forEach((c) => c.classList.remove("selected"));
+        card.classList.add("selected");
+        const topic = card.dataset.topic;
+        const rec = QUIZ_RECS[topic];
+        document.getElementById("quizResultTitle").textContent = rec.title;
+        document.getElementById("quizResultText").textContent = rec.text;
+        document.getElementById("quizResult").classList.add("show");
+        // Scroll suave al resultado
+        setTimeout(() => {
+          document
+            .getElementById("quizResult")
+            .scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 100);
+      }
+
+      // ============================
+      // Tests GAD-7 y PHQ-9
+      // ============================
+      const GAD7_QUESTIONS = [
+        "Sentirse nervioso/a, ansioso/a o muy alterado/a",
+        "No poder dejar de preocuparse o controlar la preocupación",
+        "Preocuparse demasiado por diferentes cosas",
+        "Dificultad para relajarse",
+        "Estar tan inquieto/a que es difícil quedarse quieto/a",
+        "Irritarse o molestarse fácilmente",
+        "Sentir miedo, como si algo terrible fuese a pasar",
+      ];
+      const PHQ9_QUESTIONS = [
+        "Poco interés o placer en hacer cosas",
+        "Sentirse decaído/a, deprimido/a o sin esperanza",
+        "Problemas para dormir o dormir demasiado",
+        "Sentirse cansado/a o con poca energía",
+        "Poco apetito o comer en exceso",
+        "Sentirse mal con uno/a mismo/a o como un fracaso",
+        "Dificultad para concentrarse",
+        "Moverse o hablar muy lento, o estar inquieto/a",
+        "Pensamientos de hacerse daño o estar mejor muerto/a",
+      ];
+      const OPTIONS = [
+        { v: 0, label: "Nunca" },
+        { v: 1, label: "Varios días" },
+        { v: 2, label: "Más de la mitad de los días" },
+        { v: 3, label: "Casi todos los días" },
+      ];
+
+      function buildTestQuestions(containerId, name, questions) {
+        const container = document.getElementById(containerId);
+        container.innerHTML = questions
+          .map(
+            (q, i) => `
+          <div class="test-question">
+            <label>${i + 1}. ${q}</label>
+            <div class="test-options">
+              ${OPTIONS.map(
+                (o) => `
+                <label>
+                  <input type="radio" name="${name}_${i}" value="${o.v}" required />
+                  <span>${o.label}</span>
+                </label>
+              `
+              ).join("")}
+            </div>
+          </div>
+        `
+          )
+          .join("");
+      }
+
+      buildTestQuestions("gad7Questions", "gad7", GAD7_QUESTIONS);
+      buildTestQuestions("phq9Questions", "phq9", PHQ9_QUESTIONS);
+
+      function switchTest(id) {
+        document
+          .querySelectorAll(".test-tab")
+          .forEach((t) => t.classList.remove("active"));
+        document
+          .querySelectorAll(".test-content")
+          .forEach((c) => c.classList.remove("active"));
+        event.currentTarget.classList.add("active");
+        document.getElementById(id).classList.add("active");
+      }
+
+      function getScore(formId, count) {
+        const form = document.getElementById(formId);
+        let score = 0;
+        let answered = 0;
+        for (let i = 0; i < count; i++) {
+          const sel = form.querySelector(
+            `input[name="${formId.replace("Form", "")}_${i}"]:checked`
+          );
+          if (sel) {
+            score += parseInt(sel.value);
+            answered++;
+          }
+        }
+        return answered === count ? score : null;
+      }
+
+      function renderResult(resultEl, score, ranges, ctaText) {
+        let r;
+        for (const range of ranges) {
+          if (score <= range.max) {
+            r = range;
+            break;
+          }
+        }
+        resultEl.className = `test-result show ${r.level}`;
+        resultEl.innerHTML = `
+          <h4>${r.title} (puntaje ${score})</h4>
+          <p>${r.text}</p>
+          <a href="#agenda">${ctaText}</a>
+        `;
+        setTimeout(
+          () => resultEl.scrollIntoView({ behavior: "smooth", block: "center" }),
+          100
+        );
+      }
+
+      function calcGad7() {
+        const score = getScore("gad7Form", 7);
+        if (score === null) {
+          alert("Por favor responde todas las preguntas.");
+          return;
+        }
+        renderResult(
+          document.getElementById("gad7Result"),
+          score,
+          [
+            {
+              max: 4,
+              level: "low",
+              title: "Ansiedad mínima",
+              text:
+                "Tus síntomas de ansiedad son bajos. Mantén tus hábitos saludables. Si quieres, agenda una sesión de prevención.",
+            },
+            {
+              max: 9,
+              level: "low",
+              title: "Ansiedad leve",
+              text:
+                "Niveles leves de ansiedad. La sesión de diagnóstico de 30 min puede darte herramientas concretas para manejarla.",
+            },
+            {
+              max: 14,
+              level: "mid",
+              title: "Ansiedad moderada",
+              text:
+                "Niveles moderados que pueden afectar tu día a día. Te recomendamos iniciar terapia con enfoque TCC o mindfulness.",
+            },
+            {
+              max: 21,
+              level: "high",
+              title: "Ansiedad severa",
+              text:
+                "Tus niveles son altos. Te recomendamos atención profesional pronto. Considera la asesoría de emergencia o agenda terapia esta semana.",
+            },
+          ],
+          "Agendar sesión recomendada"
+        );
+      }
+
+      function calcPhq9() {
+        const score = getScore("phq9Form", 9);
+        if (score === null) {
+          alert("Por favor responde todas las preguntas.");
+          return;
+        }
+        // Pregunta 9 (suicidio) — alerta si > 0
+        const q9 = document.querySelector('input[name="phq9_8"]:checked');
+        const suicidalRisk = q9 && parseInt(q9.value) > 0;
+
+        const ranges = [
+          {
+            max: 4,
+            level: "low",
+            title: "Sin depresión",
+            text:
+              "Tus síntomas son mínimos. Sigue cuidando tu bienestar emocional.",
+          },
+          {
+            max: 9,
+            level: "low",
+            title: "Depresión leve",
+            text:
+              "Síntomas leves. La sesión de diagnóstico te ayudará a identificar disparadores y construir un plan.",
+          },
+          {
+            max: 14,
+            level: "mid",
+            title: "Depresión moderada",
+            text:
+              "Niveles moderados. Te recomendamos iniciar terapia. En algunos casos puede ser útil evaluación psiquiátrica paralela.",
+          },
+          {
+            max: 19,
+            level: "high",
+            title: "Depresión moderadamente severa",
+            text:
+              "Niveles altos. Te recomendamos atención profesional pronto, combinando terapia y posible evaluación psiquiátrica.",
+          },
+          {
+            max: 27,
+            level: "high",
+            title: "Depresión severa",
+            text:
+              "Niveles muy altos. Te recomendamos atención profesional inmediata. Solicita la asesoría de emergencia.",
+          },
+        ];
+
+        renderResult(
+          document.getElementById("phq9Result"),
+          score,
+          ranges,
+          "Agendar sesión recomendada"
+        );
+
+        if (suicidalRisk) {
+          const el = document.getElementById("phq9Result");
+          el.innerHTML += `
+            <div style="background:#fdeae3;border-left:4px solid #e07856;padding:1rem;margin-top:1rem;border-radius:8px">
+              <strong>⚠️ Atención importante:</strong> indicaste pensamientos de
+              hacerte daño. <strong>Por favor llama ahora a la
+              <a href="tel:106" style="color:#cc6644">Línea 106</a> o
+              <a href="tel:192" style="color:#cc6644">192 opción 4</a></strong>.
+              No estás solo/a. La ayuda profesional es gratuita y confidencial.
+            </div>
+          `;
+        }
+      }
+
+      // ============================
+      // FAQ accordion
+      // ============================
+      function toggleFaq(item) {
+        item.classList.toggle("active");
+      }
+
+      // ============================
+      // Calendly switcher
+      // ============================
+      function switchCalendly(type) {
+        document
+          .querySelectorAll(".calendly-tab")
+          .forEach((t) => t.classList.remove("active"));
+        event.currentTarget.classList.add("active");
+        loadCalendly(CALENDLY_URLS[type]);
+      }
+
+      function loadCalendly(url) {
+        const container = document.getElementById("calendly-container");
+        container.innerHTML = "";
+        if (typeof Calendly !== "undefined") {
+          Calendly.initInlineWidget({
+            url: url,
+            parentElement: container,
+            prefill: {},
+            utm: {},
+          });
+        } else {
+          setTimeout(() => loadCalendly(url), 500);
+        }
+      }
+
+      window.addEventListener("load", () => {
+        loadCalendly(CALENDLY_URLS.diagnostico);
+      });
+    </script>
+  </body>
+</html>
